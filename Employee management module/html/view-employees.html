@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Employees - EMS</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/employee.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>EMS</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="add-employee.html">Add Employee</a>
+            <button id="logoutBtn" class="logout-button">Logout</button>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <h1>Employee Details</h1>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchEmployee"
+                placeholder="Search by name, ID or department"
+            >
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="employeeTableBody"></tbody>
+            </table>
+        </div>
+
+        <p id="emptyMessage"></p>
+
+        <a href="add-employee.html" class="primary-button">
+            Add New Employee
+        </a>
+
+    </main>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/employee.js"></script>
+</body>
+</html>

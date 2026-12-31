@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Attendance - EMS</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/employee.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>EMS</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="view-employees.html">Employees</a>
+            <button id="logoutBtn" class="logout-button">Logout</button>
+        </nav>
+    </header>
+
+    <main class="attendance-container">
+
+        <h1>My Attendance</h1>
+
+        <div class="attendance-card">
+
+            <h2>Today's Attendance</h2>
+
+            <p id="currentDate"></p>
+
+            <h3 id="attendanceStatus">Not Checked In</h3>
+
+            <div class="attendance-details">
+
+                <p>
+                    Check-in:
+                    <span id="checkInTime">--:--</span>
+                </p>
+
+                <p>
+                    Check-out:
+                    <span id="checkOutTime">--:--</span>
+                </p>
+
+            </div>
+
+            <div class="attendance-buttons">
+
+                <button type="button" id="checkInBtn">
+                    Check In
+                </button>
+
+                <button type="button" id="checkOutBtn">
+                    Check Out
+                </button>
+
+            </div>
+
+            <p id="attendanceMessage"></p>
+
+        </div>
+
+        <a href="dashboard.html" class="back-link">
+            Back to Dashboard
+        </a>
+
+    </main>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
